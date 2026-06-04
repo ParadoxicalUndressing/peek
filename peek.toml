@@ -1,0 +1,39 @@
+# Peek - Personal command reference tool
+#
+# Available colors:
+#   - red
+#   - green
+#   - blue
+#   - yellow
+#   - cyan
+#   - magenta
+#   - white
+#   - bright_red
+#   - bright_green
+#   - bright_blue
+#   - bright_yellow
+#   - bright_cyan
+#   - bright_magenta
+#
+# Add 'color = "colorname"' to any category.
+# Leave out the color field to use your terminal's default color.
+
+[git]
+color = "bright_green"
+commands = [
+    { name = "git status", description = "Show working tree status" },
+    { name = "git add .", description = "Stage all changes" },
+    { name = "git commit -m 'msg'", description = "Commit with message" },
+    { name = "git push", description = "Push to remote" },
+    { name = "git pull", description = "Pull from remote" },
+]
+
+[files]
+color = "cyan"
+commands = [
+    { name = "cp -r <src> <dst>", description = "Copy directory recursively" },
+    { name = "mv <src> <dst>", description = "Move or rename" },
+    { name = "rm -rf <dir>", description = "Delete directory and contents" },
+    { name = "find . -name '<pattern>'", description = "Find files by name" },
+    { name = "chmod +x <file>", description = "Make file executable" },
+]
